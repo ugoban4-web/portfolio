@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Гобан Юрій — Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<canvas id="starfield"></canvas>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Гобан Юрій<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#projects">projects</a></li>
+    <li><a href="#about">about</a></li>
+    <li><a href="#contact">contact</a></li>
+    <li><a href="https://github.com/ugoban4-web" target="_blank" class="nav-badge">github ↗</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="wrapper">
+    <p class="hero-eyebrow">// full-stack developer · УЖНУ ФІТ ІСТ</p>
+    <h1 class="hero-name">
+      Гобан
+      <span class="ghost">Юрій</span>
+    </h1>
+    <div class="hero-line"></div>
+    <p class="hero-desc">
+      Розробляю веб-застосунки, AI-інструменти та інтерактивні досвіди.
+      Від edge-AI аудиту корупції до художніх портфоліо з атмосферою —
+      кожен проєкт це окремий всесвіт.
+    </p>
+    <div class="hero-meta">
+      <span class="hero-meta-item">Закарпаття, Ужгород</span>
+      <span class="hero-meta-item">УЖНУ · ФІТ · ІСТ</span>
+      <span class="hero-meta-item">ugoban4-web</span>
+    </div>
+    <div class="hero-tags">
+      <span class="tag">JavaScript</span>
+      <span class="tag">React</span>
+      <span class="tag">Python</span>
+      <span class="tag">Node.js</span>
+      <span class="tag">AI / LLM</span>
+      <span class="tag">WebGL</span>
+      <span class="tag">Edge Computing</span>
+    </div>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">переглянути роботи →</a>
+      <a href="https://github.com/ugoban4-web" target="_blank" class="btn btn-ghost">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrapper">
+    <p class="section-label reveal">// projects</p>
+    <h2 class="section-title reveal">Обрані роботи</h2>
+
+    <!-- 01 — AI Auditor -->
+    <div class="featured-card reveal">
+      <div class="featured-glow" style="background:var(--accent);top:-80px;right:-80px;"></div>
+      <div class="featured-glow" style="background:var(--accent2);bottom:-80px;left:-80px;opacity:0.04;"></div>
+      <span class="featured-badge">FEATURED</span>
+      <div>
+        <div class="featured-num">01 — Python · AI · Edge Computing</div>
+        <h3 class="featured-title">Edge-AI<br>Auditor</h3>
+        <p class="featured-desc">
+          Гібридна система виявлення корупційних аномалій у бюджетах України.
+          Працює 100% локально — жодного хмарного API. Z-Score математика +
+          локальний LLM Gemma-3-4B через LM Studio. Air-gapped ready.
+        </p>
+        <div class="featured-tech">
+          <span class="tech-badge tech-py">Python</span>
+          <span class="tech-badge tech-ai">Gemma 3-4B</span>
+          <span class="tech-badge tech-edge">Edge AI</span>
+          <span class="tech-badge tech-edge">RTX 3060</span>
+        </div>
+        <div class="featured-links">
+          <a href="https://github.com/ugoban4-web/AI_Auditor" target="_blank" class="btn btn-ghost" style="font-size:11px;padding:8px 16px;">→ github</a>
+        </div>
+      </div>
+      <div class="preview-box">
+        <div class="preview-bar">
+          <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+          <span class="preview-bar-title">auditor.py — python</span>
+        </div>
+        <div class="preview-body">
+          <div class="t-line"><span class="t-prompt">$</span><span class="t-cmd">python auditor.py</span></div>
+          <span class="t-out">▸ Завантаження budget.csv...</span>
+          <span class="t-out">▸ Записів: <span style="color:var(--text)">2 847</span> · Категорій: <span style="color:var(--text)">14</span></span>
+          <span class="t-out">▸ Z-Score аналіз (threshold=3.0)...</span>
+          <span class="t-err">⚠ Аномалія #047 — ₴2,400,000 [z=4.82]</span>
+          <span class="t-err">⚠ Аномалія #183 — ₴8,100,000 [z=6.21]</span>
+          <span class="t-err">⚠ Аномалія #291 — ₴1,900,000 [z=3.95]</span>
+          <span class="t-warn">→ Знайдено 3 підозрілих транзакцій</span>
+          <span class="t-out">▸ Запит до localhost:1234 (Gemma-3-4B)...</span>
+          <span class="t-ok">✓ LLM аналіз завершено за 4.8с</span>
+          <span class="t-ok">✓ Збережено: report_2026-05-15.txt</span>
+          <div class="t-line" style="margin-top:4px"><span class="t-prompt">$</span><span class="t-cursor"></span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 02 — Diana -->
+    <div class="featured-card reveal">
+      <div class="featured-glow" style="background:#c9a0dc;top:-60px;left:-60px;opacity:0.08;"></div>
+      <div class="featured-glow" style="background:#f5a0c0;bottom:-60px;right:-60px;opacity:0.05;"></div>
+      <span class="featured-badge" style="color:#e0b8f0;border-color:rgba(224,184,240,0.3);">LIVE SITE</span>
+      <div>
+        <div class="featured-num">02 — HTML · CSS · JS · GitHub Pages</div>
+        <h3 class="featured-title">Diana —<br>Світ без слів</h3>
+        <p class="featured-desc">
+          Атмосферне портфоліо для художниці. Вхід через вибір звуку, 10 ілюстрованих розділів з плавними переходами, фонова музика. Живий сайт на GitHub Pages.
+        </p>
+        <div class="featured-tech">
+          <span class="tech-badge tech-html">HTML</span>
+          <span class="tech-badge tech-css">CSS</span>
+          <span class="tech-badge tech-js">JS</span>
+          <span class="tech-badge" style="background:rgba(224,184,240,0.1);color:#e0b8f0;border:1px solid rgba(224,184,240,0.18);">GitHub Pages</span>
+        </div>
+        <div class="featured-links">
+          <a href="https://ugoban4-web.github.io/Diana/" target="_blank" class="btn btn-primary" style="font-size:11px;padding:8px 16px;background:#c9a0dc;border-color:#c9a0dc;color:#1a0a20;">🌸 live demo</a>
+          <a href="https://github.com/ugoban4-web/Diana" target="_blank" class="btn btn-ghost" style="font-size:11px;padding:8px 16px;">→ github</a>
+        </div>
+      </div>
+      <div class="diana-preview">
+        <canvas id="dianaStars" style="position:absolute;inset:0;width:100%;height:100%;"></canvas>
+        <div class="diana-logo">Diana</div>
+        <div class="diana-sub">Ілюстрації · Світ без слів</div>
+        <div class="diana-chapters">
+          <span class="diana-chapter">I · Стежками душі</span>
+          <span class="diana-chapter">II · Від початку</span>
+          <span class="diana-chapter">III · Бути людиною</span>
+          <span class="diana-chapter">IV · У роздумах</span>
+          <span class="diana-chapter">V · Скорбота</span>
+          <span class="diana-chapter">VI · Втрачене світло</span>
+          <span class="diana-chapter">VII · Чужий</span>
+          <span class="diana-chapter">VIII · Погляд у себе</span>
+        </div>
+        <div style="margin-top:1.2rem;font-size:10px;color:rgba(232,213,192,0.3);letter-spacing:0.12em;position:relative;z-index:1;">♪ з музикою · без слів</div>
+      </div>
+    </div>
+
+    <!-- 03 — Space Love -->
+    <div class="featured-card reveal">
+      <div class="featured-glow" style="background:var(--accent2);top:-60px;right:-60px;opacity:0.09;"></div>
+      <span class="featured-badge">WEBGL</span>
+      <div>
+        <div class="featured-num">03 — JavaScript · WebGL · GLSL Shaders</div>
+        <h3 class="featured-title">Space<br>Love</h3>
+        <p class="featured-desc">
+          Інтерактивна космічна симуляція з власними GLSL-шейдерами, фізичним рушієм і процедурно генерованими галактиками. Модульна архітектура: galaxy.js, physics.js, shaders.js, textures.js.
+        </p>
+        <div class="featured-tech">
+          <span class="tech-badge tech-js">JavaScript</span>
+          <span class="tech-badge tech-wgl">WebGL</span>
+          <span class="tech-badge tech-wgl">GLSL</span>
+          <span class="tech-badge tech-css">CSS</span>
+        </div>
+        <div class="featured-links">
+          <a href="https://github.com/ugoban4-web/space-love" target="_blank" class="btn btn-ghost" style="font-size:11px;padding:8px 16px;">→ github</a>
+        </div>
+      </div>
+      <div style="background:var(--bg2);border:1px solid var(--border);border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:0.5rem;min-height:200px;">
+        <canvas id="spaceCanvas" style="width:100%;height:190px;display:block;border-radius:6px;"></canvas>
+      </div>
+    </div>
+
+    <!-- 04 — Mars Mission -->
+    <div class="featured-card reveal">
+      <div class="featured-glow" style="background:var(--accent4);top:-60px;right:-60px;opacity:0.07;"></div>
+      <span class="featured-badge" style="color:var(--accent4);border-color:rgba(248,124,79,0.3);">REACT APP</span>
+      <div>
+        <div class="featured-num">04 — React · Vite · JavaScript</div>
+        <h3 class="featured-title">Mars<br>Mission</h3>
+        <p class="featured-desc">
+          SPA про дослідження Марсу на React + Vite. Сучасна архітектура з ESLint, модульний розподіл компонентів, HMR dev-сервер, оптимізований production білд.
+        </p>
+        <div class="featured-tech">
+          <span class="tech-badge tech-react">React</span>
+          <span class="tech-badge tech-js">Vite</span>
+          <span class="tech-badge tech-css">CSS</span>
+          <span class="tech-badge tech-edge">ESLint</span>
+        </div>
+        <div class="featured-links">
+          <a href="https://github.com/ugoban4-web/mars-mission" target="_blank" class="btn btn-ghost" style="font-size:11px;padding:8px 16px;">→ github</a>
+        </div>
+      </div>
+      <div class="preview-box">
+        <div class="preview-bar">
+          <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+          <span class="preview-bar-title">Mars Mission — Dashboard</span>
+        </div>
+        <div style="padding:1.2rem;">
+          <div class="mars-stat-row">
+            <div class="mars-stat"><div class="mars-stat-val">-63°C</div><div class="mars-stat-label">Температура</div></div>
+            <div class="mars-stat"><div class="mars-stat-val">3.72</div><div class="mars-stat-label">Гравітація</div></div>
+            <div class="mars-stat"><div class="mars-stat-val">687</div><div class="mars-stat-label">Дні / рік</div></div>
+            <div class="mars-stat"><div class="mars-stat-val">2</div><div class="mars-stat-label">Супутники</div></div>
+          </div>
+          <div style="font-size:10px;color:var(--text-dimmer);margin:8px 0 4px;letter-spacing:0.06em;">ПРОГРЕС МІСІЇ</div>
+          <div class="mars-progress"><div class="mars-bar"></div></div>
+          <div style="font-size:10px;color:var(--accent4);margin-top:4px;text-align:right;">67% завершено</div>
+          <div style="margin-top:10px;display:flex;gap:6px;">
+            <div class="preview-bar" style="flex:1;border:1px solid rgba(248,124,79,0.2);border-radius:6px;background:rgba(248,124,79,0.05);padding:6px 10px;font-size:10px;color:var(--accent4);">🚀 Місія активна</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SMALL GRID: Svitloye + Praktik + Portfolio -->
+    <div class="projects-grid reveal">
+
+      <div class="project-card green" style="cursor:default;">
+        <div class="project-num">05</div>
+        <span class="project-icon">⚡</span>
+        <h3 class="project-title">Svitloye App</h3>
+        <p class="project-desc">Fullstack monorepo: Node.js сервер + React клієнт. REST API архітектура.</p>
+        <div style="margin-bottom:1rem;">
+          <div class="api-row"><span class="method get">GET</span><span class="api-path">/api/schedule</span><span class="api-status">200</span></div>
+          <div class="api-row"><span class="method post">POST</span><span class="api-path">/api/notify</span><span class="api-status">201</span></div>
+          <div class="api-row"><span class="method put">PUT</span><span class="api-path">/api/status</span><span class="api-status">200</span></div>
+        </div>
+        <div class="project-meta">
+          <div class="project-tech"><span class="tech-badge tech-node">Node</span><span class="tech-badge tech-js">JS</span></div>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/ugoban4-web/svitloye-app" target="_blank" class="plink">→ github</a>
+        </div>
+      </div>
+
+      <div class="project-card blue" style="cursor:default;">
+        <div class="project-num">06</div>
+        <span class="project-icon">🖥️</span>
+        <h3 class="project-title">Praktik</h3>
+        <p class="project-desc">Мультисторінковий сайт: gaming, configurator, servers, support, products.</p>
+        <div style="margin-bottom:1rem;">
+          <div class="page-item"><span>index.html</span><span class="page-dot live"></span></div>
+          <div class="page-item"><span>gaming.html</span><span class="page-dot live"></span></div>
+          <div class="page-item"><span>configurator.html</span><span class="page-dot"></span></div>
+          <div class="page-item"><span>servers.html</span><span class="page-dot"></span></div>
+        </div>
+        <div class="project-meta">
+          <div class="project-tech"><span class="tech-badge tech-html">HTML</span><span class="tech-badge tech-js">JS</span><span class="tech-badge tech-css">CSS</span></div>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/ugoban4-web/praktik" target="_blank" class="plink">→ github</a>
+        </div>
+      </div>
+
+      <div class="project-card purple" style="cursor:default;">
+        <div class="project-num">07</div>
+        <span class="project-icon">🌐</span>
+        <h3 class="project-title">Portfolio v1</h3>
+        <p class="project-desc">Попередня версія портфоліо — задеплоєна на Vercel. Живий сайт.</p>
+        <div style="background:var(--bg2);border:1px solid var(--border);border-radius:6px;margin-bottom:1rem;overflow:hidden;">
+          <div class="browser-bar"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><div class="browser-url">my-portfolio-liart-two-78.vercel.app</div></div>
+          <div style="padding:0.75rem 1rem;font-size:10px;color:var(--text-dimmer);">Deployed on Vercel · JS + CSS</div>
+        </div>
+        <div class="project-meta">
+          <div class="project-tech"><span class="tech-badge tech-js">JS</span><span class="tech-badge tech-css">CSS</span></div>
+        </div>
+        <div class="project-links">
+          <a href="https://my-portfolio-liart-two-78.vercel.app/" target="_blank" class="plink live">🟢 live</a>
+          <a href="https://github.com/ugoban4-web/my-portfolio" target="_blank" class="plink">→ github</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrapper">
+    <p class="section-label reveal">// about</p>
+    <h2 class="section-title reveal">Про мене</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Мене звати <strong style="color:var(--text)">Гобан Юрій</strong> — розробник з Закарпаття. Навчаюсь на спеціальності ІСТ у УЖНУ на факультеті ФІТ.</p>
+        <p>Захоплений нестандартними проєктами — від edge-AI що виявляє корупцію в бюджетах, до атмосферних художніх сайтів з музикою. Вірю що код може бути і технічним рішенням, і мистецтвом одночасно.</p>
+        <p>Фокус 2026: privacy-first AI, WebGL візуалізації, fullstack JS/Python продукти.</p>
+        <div style="margin-top:2rem;display:flex;gap:0.75rem;flex-wrap:wrap;">
+          <a href="https://github.com/ugoban4-web" target="_blank" class="btn btn-ghost">github.com/ugoban4-web ↗</a>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="stat-grid">
+          <div class="stat-card">
+            <div class="stat-num">8<span style="color:var(--accent)">+</span></div>
+            <div class="stat-label">репозиторіїв</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" style="color:var(--accent3);">2</div>
+            <div class="stat-label">live сайти</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" style="font-size:1.6rem;">🏔️</div>
+            <div class="stat-label">Закарпаття</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" style="font-size:1.2rem;">УЖНУ</div>
+            <div class="stat-label">ФІТ · ІСТ</div>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <div class="skill-group-label">Frontend</div>
+            <div class="skill-item"><span class="sdot"></span>React + Vite</div>
+            <div class="skill-item"><span class="sdot"></span>JavaScript ES2024</div>
+            <div class="skill-item"><span class="sdot"></span>HTML / CSS</div>
+            <div class="skill-item"><span class="sdot"></span>WebGL / GLSL</div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-label">Backend & AI</div>
+            <div class="skill-item"><span class="sdot p"></span>Node.js</div>
+            <div class="skill-item"><span class="sdot p"></span>Python</div>
+            <div class="skill-item"><span class="sdot g"></span>Local LLMs</div>
+            <div class="skill-item"><span class="sdot g"></span>Edge Computing</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrapper">
+    <div class="contact-inner reveal">
+      <p class="section-label" style="text-align:center;">// contact</p>
+      <h2 class="contact-title">Поговоримо?</h2>
+      <p style="color:var(--text-dim);margin-top:0.75rem;font-size:13px;">Відкритий до нових проєктів, ідей і колаборацій.</p>
+      <div class="contact-links">
+        <a href="https://github.com/ugoban4-web" target="_blank" class="btn btn-primary">GitHub →</a>
+        <a href="mailto:ugoban4@gmail.com" class="btn btn-ghost">email ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrapper">
+  <footer>
+    <span>© 2026 Гобан Юрій · ugoban4</span>
+    <span>УЖНУ · ФІТ · ІСТ · Закарпаття 🏔️</span>
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
